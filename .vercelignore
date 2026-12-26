@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+server/
+audio/
+assets/
+docs/
+tests/
+scripts/
+render.yaml
+Dockerfile
+.git/
+.env
+.env.*
