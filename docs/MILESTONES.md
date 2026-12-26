@@ -1,0 +1,11 @@
+# GULLY RUSH — Milestone Log
+
+## Completed Milestones
+1. **Environment & Research**: Inspected Node 26, Blender 5.2, Python 3.12, ffmpeg 9, `edge-tts`; verified current APIs for Three.js `0.188`, Rapier `0.21`, Colyseus `0.18` + Schema v5 builder API, Vite `8.4`.
+2. **Project Architecture & Shared Package (`@gully-rush/shared`)**: Built monorepo (`client/`, `server/`, `shared/`, `assets/`, `audio/...`, `docs/`, `tests/`), Masala Chowk district map data, catalogs (4 modes, 4 scooters, 4 characters, 8 power-ups, 20 audio events, 41 voice lines), Colyseus Schema v5 state, and geometry/ranking helpers.
+3. **Blender GLB Asset Pipeline**: Exported 7 stylized Y-up `.glb` assets (`scooter_classic`, `scooter_sport`, `auto_rickshaw`, `parcel_box`, `chappal`, `rocket`, `traffic_cone`) into `assets/models/` and `client/public/models/`.
+4. **Original Audio Asset Pipeline**: Generated 41 original Hindi/Hinglish meme voice lines via `edge-tts` + `ffmpeg` normalization, vehicle SFX, combat SFX, UI cues, bazaar ambience, and a 128 BPM dhol-funk music loop.
+5. **Authoritative Colyseus Multiplayer Server**: Private 5-char room codes, up to 6 players + AI fill bots, `onDrop`/`onReconnect`/`onLeave(CloseCode)` handling, server-side input clamping, building collision resolution, combat/projectile/hazard/parcel simulation, and `/health` + `/api/rooms/check/:code` endpoints.
+6. **Three.js + Rapier 3D Client & Gameplay**: Golden-hour Masala Chowk district, dynamic destructible props, moving traffic loop (auto-rickshaws, sedan, bus), articulated scooters/riders/cosmetics, responsive drift physics, all 4 game modes, AI navigation using shortcuts, combat & all 8 power-ups.
+7. **Viral Meme Audio Engine & Dialogue Studio**: 7 independent gain buses, spatial remote audio, `SoundVariationEngine` (no repeats, priority, cooldowns, max 2 voices, critical interruption, Clean/Unfiltered toggle), captions, and IndexedDB-persisted Dialogue Studio (WAV/MP3, ≤ 5 MB, ≤ 6.0 s validation).
+8. **Stylized UI & Mobile Controls**: Main menu over live 3D showcase, mode selector, live 3D garage, multiplayer lobby, HUD with minimap & rotating parcel arrow, pause/audio/studio modals, results leaderboard, and responsive mobile joystick + combat buttons.

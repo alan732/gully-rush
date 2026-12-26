@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "license": "Original GULLY RUSH audio assets",
+  "voicesCount": 41,
+  "events": [
+    "close_call",
+    "deathmatch_streak",
+    "delivery_success",
+    "explosion",
+    "fall_off",
+    "got_punched",
+    "horn_taunt",
+    "launch_rocket",
+    "match_lose",
+    "match_win",
+    "near_miss",
+    "overtaken",
+    "parcel_pickup",
+    "parcel_steal",
+    "punch_hit",
+    "respawn",
+    "scooter_crash",
+    "speed_boost",
+    "throw_chappal",
+    "unexpected_collision"
+  ]
+}
